@@ -1,0 +1,10 @@
+{
+  "findings": [
+    {"host": "web-01", "plugin_id": "10001", "title": "TLS 1.0 enabled", "severity": "medium", "cve": "", "cvss": 5.9},
+    {"host": "web-01", "plugin_id": "10002", "title": "OpenSSL buffer overflow", "severity": "critical", "cve": "CVE-2026-0001", "cvss": 9.8},
+    {"host": "web-01", "plugin_id": "10002", "title": "OpenSSL buffer overflow (rescan duplicate)", "severity": "critical", "cve": "CVE-2026-0001", "cvss": 9.8},
+    {"host": "db-01", "plugin_id": "10003", "title": "Missing security patch", "severity": "high", "cve": "CVE-2026-0002", "cvss": 7.5},
+    {"host": "db-01", "plugin_id": "10004", "title": "SSH weak cipher", "severity": "low", "cve": "", "cvss": 3.1},
+    {"host": "app-01", "plugin_id": "10002", "title": "OpenSSL buffer overflow", "severity": "critical", "cve": "CVE-2026-0001", "cvss": 9.8}
+  ]
+}
